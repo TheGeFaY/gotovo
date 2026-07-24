@@ -1,0 +1,336 @@
+/* @media only screen and (max-width: 1300px) {
+    .PhoneBlock img {
+        width: 72%;
+        margin-top: 50px;
+    }
+    .blockOne p:nth-child(1) {
+        font-size: 53px;
+    }
+    .blockOne p:nth-child(2) {
+        font-size: 16px;
+    }
+    .AppStore {
+        width: 174px;
+        height: 46px;
+        font-size: 15px;
+    }
+    .PlayMarket {
+        width: 174px;
+        height: 46px;
+        font-size: 15px;
+    }
+}
+@media only screen and (max-width: 1200px) {
+    .PhoneBlock img {
+        margin-top: 83px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    .PhoneBlock img {
+        margin-top: 150px;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    .AppStore {
+        width: 157px;
+        height: 46px;
+        font-size: 13px;
+    }
+    .PlayMarket {
+        width: 157px;
+        height: 46px;
+        font-size: 13px;
+    }
+    .PhoneBlock img {
+        margin-top: 160px;
+    }
+}
+
+@media only screen and (max-width: 700px) {
+    .PhoneBlock img {
+        margin-top: 250px;
+    }
+    .blockOne p:nth-child(1) {
+        font-size: 45px;
+    }
+}
+
+ */
+
+@media only screen and (max-width: 1300px) {
+    .menu {
+        display: none;
+    }
+    .together {
+        justify-content: space-between;
+    }
+
+    .PhoneBlock img {
+        width: 300px;
+        max-width: 100%;
+    }
+
+    .blockstogether {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .blockOne p:nth-child(1) {
+        font-size: 46px;
+        font-weight: 500;
+        margin-top: 100px;
+    }
+
+    .AppStore {
+        width: 157px;
+        height: 46px;
+        font-size: 13px;
+    }
+
+    .PlayMarket {
+        width: 157px;
+        height: 46px;
+        font-size: 13px;
+    }
+
+    .blockOne {
+        text-align: center;
+        align-items: center;
+        margin: auto;
+    }
+
+    .buttontogether {
+        text-align: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .about p:nth-child(1) {
+        font-size: 28px;
+    }
+
+    .about p:nth-child(2) {
+        font-size: 14px;
+    }
+
+    .Cards {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .SectionTogether {
+        flex-direction: column;
+        align-items: center;
+        align-items: center;
+    }
+
+    .SectionBlock p:nth-child(1) {
+        font-size: 32px;
+        padding-top: 56px;
+        text-align: center;
+    }
+
+    .icontogether {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .SectionBlockTwo img {
+        width: 300px;
+        max-width: 100%;
+    }
+    .story {
+        font-size: 30px;
+    }
+    .NewCards {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .NewCard {
+        width: 300px;
+        height: 240px;
+    }
+    .CardText {
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    .lorem {
+        font-size: 17px;
+    }
+    .date {
+        font-size: 17px;
+        margin-top: 7px;
+    }
+    .NewCardTwo {
+        width: 300px;
+        height: 240px;
+    }
+    .TarifesTogether {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .LastTogether {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .LoginBlock {
+        align-items: center;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .footertogether {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+}
+
+@media only screen and (max-width: 580px) {
+    .SectionBlockTwo img {
+        width: 250px;
+        max-width: 90%;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .BlockTitle p:nth-child(1) {
+        font-size: 28px;
+    }
+    .BlockTitle p:nth-child(2) {
+        font-size: 14px;
+    }
+    .buttontogethertwo {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    .LoginBlock {
+        width: 310px;
+        align-items: center;
+        text-align: center;
+        margin-top: 20px;
+    }
+    .Inputs input {
+        width: 220px;
+        height: 43px;
+        font-size: 15px;
+        margin-left: 5px;
+    }
+    .ForumTogether label {
+        font-size: 14px;
+    }
+    .sing {
+        width: 275px;
+        height: 50px;
+    }
+    .AppStoreFooter {
+        width: 150px;
+        height: 48px;
+        font-size: 14px;
+        text-align: center;
+        align-items: center;
+    }
+    .PlayMarketFooter {
+        width: 150px;
+        height: 48px;
+        font-size: 14px;
+        text-align: center;
+        align-items: center;
+    }
+    .FooterBtn {
+        gap: 10px;
+    }
+
+
+}
+
+@media only screen and (max-width: 450px) {
+
+    .Card,
+    .CardTwo,
+    .CardThree,
+    .CardFour,
+    .CardFive,
+    .CardSix {
+        width: 302px;
+        min-width: 302px;
+    }
+
+    .SectionBlockTwo img {
+        width: 150px;
+        max-width: 80%;
+    }
+
+    .SectionBlock p:nth-child(2) {
+        font-size: 14px;
+        padding-top: 56px;
+    }
+
+    .icontogether input {
+        width: 185px;
+        height: 42px;
+    }
+    .icontogether button {
+        width: 175px;
+        height: 40px;
+    }
+
+    .SectionBlock p:nth-child(1) {
+        font-size: 25px;
+    }
+
+    .story {
+        font-size: 20px;
+    }
+    .FreeTarife {
+        width: 259px;
+        height: 397px;
+        margin-top: 10px;
+    }
+    .BasicTarife {
+        width: 259px;
+        height: 397px;
+        margin-top: 10px;
+    }
+    .AdvencedTarife {
+        width: 259px;
+        height: 397px;
+        margin-top: 10px;
+    }
+    .MostTarife {
+        width: 259px;
+        height: 397px;
+        margin-top: 10px;
+    }
+    .tarife {
+        font-size: 35px;
+    }
+}
+
+@media only screen and (max-width: 420px) {
+    .blockOne p:nth-child(1) {
+        font-size: 25px;
+        font-weight: 500;
+        margin-top: 50px;
+    }
+
+    .AppStore {
+        width: 144px;
+        height: 47px;
+        font-size: 11px;
+    }
+
+    .PlayMarket {
+        width: 144px;
+        height: 47px;
+        font-size: 11px;
+    }
+}

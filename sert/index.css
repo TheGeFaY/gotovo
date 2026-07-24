@@ -1,0 +1,1028 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+header {
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+nav {
+    background-color: #7711DD;
+    width: 100%;
+    height: 898px;
+}
+
+.logo {
+    padding-top: 19px;
+    cursor: pointer;
+}
+
+.menu {
+    gap: 34px;
+    display: flex;
+    align-items: center;
+    margin-top: 37px;
+    margin-left: auto;
+}
+
+.menu img {
+    cursor: pointer;
+}
+
+.hamburger {
+    margin-top: 20px;
+    margin-left: 55px;
+    cursor: pointer;
+}
+
+.together {
+    display: flex;
+}
+
+.blockOne p:nth-child(1) {
+    margin-top: 163px;
+    font-size: 70px;
+    font-weight: 600;
+    color: white;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.blockOne p:nth-child(2) {
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    margin-top: 30px;
+}
+
+.AppStore {
+    box-shadow: 0px 5px 0px #1a1a1a;
+    width: 189px;
+    height: 52px;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 15px;
+    border: 2px solid black;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.PlayMarket {
+    box-shadow: 0px 5px 0px #1a1a1a;
+    width: 189px;
+    height: 52px;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 15px;
+    border: 2px solid black;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.buttontogether {
+    display: flex;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.blockstogether {
+    display: flex;
+    justify-content: space-between;
+}
+
+.SectionTwo {
+    margin-top: 80px;
+}
+
+.about {
+    text-align: center;
+}
+
+.about p:nth-child(1) {
+    color: black;
+    font-size: 45px;
+    font-weight: 600;
+    font-family: 'Permanent Marker', cursive;
+}
+
+.about p:nth-child(2) {
+    color: #474A57;
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 30px;
+}
+
+.Card {
+    border-radius: 25px;
+    border: 1px solid black;
+    background-color: #FA6648;
+    color: white;
+    width: 340px;
+    height: 183px;
+}
+
+.infotogether {
+    display: flex;
+    gap: 22.4px;
+    padding-top: 25px;
+    padding-left: 20px;
+}
+
+.infotogether p {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.inCard {
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    margin-top: 16px;
+    padding-left: 20px;
+}
+
+.CardTwo {
+    border-radius: 25px;
+    border: 1px solid black;
+    background-color: #FFBD12;
+    color: white;
+    width: 340px;
+    height: 183px;
+}
+
+.CardThree {
+    border-radius: 25px;
+    border: 1px solid black;
+    background-color: #FFB0BC;
+    color: white;
+    width: 340px;
+    height: 183px;
+}
+
+.CardFour {
+    border-radius: 25px;
+    border: 1px solid black;
+    background-color: #FA6648;
+    color: white;
+    width: 340px;
+    height: 183px;
+}
+
+.CardFive {
+    border-radius: 25px;
+    border: 1px solid black;
+    background-color: #FFBD12;
+    color: white;
+    width: 340px;
+    height: 183px;
+}
+
+.CardSix {
+    border-radius: 25px;
+    border: 1px solid black;
+    background-color: #7711DD;
+    color: white;
+    width: 340px;
+    height: 183px;
+}
+
+.Cards {
+    gap: 30px;
+    display: flex;
+    margin-top: 60px;
+    scroll-behavior: smooth;
+    transition: transform .5s ease;
+}
+
+.Card,
+.CardTwo,
+.CardThree,
+.CardFour,
+.CardFive,
+.CardSix {
+    min-width: 340px;
+    flex-shrink: 0;
+}
+
+.Cards-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+.bullet {
+    width: 12px;
+    height: 12px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.bullet:hover {
+    background-color: #FFBD12;
+}
+
+.slider-nav {
+    display: flex;
+    gap: 15px;
+    margin: auto;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#slide1:checked~.Cards-container .Cards {
+    transform: translateX(0);
+}
+
+#slide2:checked~.Cards-container .Cards {
+    transform: translateX(-320px);
+}
+
+#slide3:checked~.Cards-container .Cards {
+    transform: translateX(-640px);
+}
+
+#slide4:checked~.Cards-container .Cards {
+    transform: translateX(-960px);
+}
+
+#slide1:checked~.slider-nav label[for="slide1"],
+#slide2:checked~.slider-nav label[for="slide2"],
+#slide3:checked~.slider-nav label[for="slide3"],
+#slide4:checked~.slider-nav label[for="slide4"] {
+    background: black;
+}
+
+#slide5:checked~.Cards-container .Cards {
+    transform: translateX(-1280px);
+}
+
+#slide6:checked~.Cards-container .Cards {
+    transform: translateX(-1600px);
+}
+
+#slide5:checked~.slider-nav label[for="slide5"],
+#slide6:checked~.slider-nav label[for="slide6"] {
+    background: black;
+}
+
+.SectionThree {
+    background-color: #962EFF;
+    width: 100%;
+    height: 710px;
+    margin-top: 80px;
+}
+
+.SectionBlock p:nth-child(1) {
+    font-size: 45px;
+    font-weight: 700;
+    color: white;
+    font-family: 'Permanent Marker', cursive;
+    padding-top: 164px;
+}
+
+.SectionBlock p:nth-child(2) {
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    margin-top: 25px;
+}
+
+.icontogether {
+    margin-top: 50px;
+}
+
+.icontogether input {
+    width: 277px;
+    height: 52px;
+    color: #1C1C1D;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0px 5px 0px #000000;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    padding-left: 20px;
+}
+
+.icontogether button {
+    box-shadow: 0px 5px 0px #000000;
+    background-color: #FFBD12;
+    color: white;
+    font-family: 'Permanent Marker', cursive;
+    width: 189px;
+    height: 52px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.SectionTogether {
+    display: flex;
+    justify-content: space-between;
+}
+
+.NewCard {
+    width: 380px;
+    height: 265px;
+    background-color: #1BDBC4;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    box-shadow: 0px 5px 0px #000000;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+.story {
+    color: black;
+    font-size: 45px;
+    font-weight: 600;
+    font-family: 'Permanent Marker', cursive;
+    text-align: center;
+}
+
+.SectionFour {
+    margin-top: 150px;
+}
+
+.CardText {
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-top: 25px;
+}
+
+.lorem {
+    font-size: 18px;
+    font-weight: 400;
+    color: #474A57;
+    margin-top: 5px;
+}
+
+.date {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+    margin-top: 15px;
+}
+
+.NewCards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 58px;
+}
+
+.NewCardTwo {
+    width: 380px;
+    height: 265px;
+    background-color: #962EFF;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    box-shadow: 0px 5px 0px #000000;
+    border-radius: 15px;
+    border: 2px solid black;
+}
+
+.SectionFive {
+    margin-top: 100px;
+}
+
+.SectionFive h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #474A57;
+    text-align: center;
+}
+
+.tarife {
+    font-size: 45px;
+    font-weight: 600;
+    color: #1C1C1D;
+    font-family: 'Permanent Marker', cursive;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.buttonBlock {
+    display: inline-flex;
+    border: 3px solid #000000;
+    border-radius: 50px;
+    overflow: hidden;
+    background-color: #fff;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.Month {
+    width: 140.5px;
+    height: 60px;
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+}
+
+.Years {
+    width: 140.5px;
+    height: 60px;
+    background-color: transparent;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+}
+
+.ButtonCenter {
+    display: flex;
+    justify-content: center;
+}
+
+.FreeTarife {
+    width: 278px;
+    height: 411px;
+    background-color: #F95A2C;
+    border-radius: 15px;
+    box-shadow: 0px 5px 0px #000000;
+    border: 2px solid black;
+}
+
+.FreeTarife p {
+    padding-left: 30px;
+}
+
+.FreeTarife p:nth-child(1) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.FreeTarife p:nth-child(2) {
+    font-size: 30px;
+    font-weight: 600;
+    color: #1C1C1D;
+    padding-top: 20px;
+    font-family: 'Montserrat', cursive;
+}
+
+.FreeTarife p:nth-child(3) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.FreeTarife p:nth-child(4) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.FreeTarife p:nth-child(5) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.FreeTarife p:nth-child(6) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.started {
+    width: 217px;
+    height: 56px;
+    background-color: #FFFFFF;
+    color: #1C1C1D;
+    font-size: 16px;
+    font-weight: 900;
+    font-family: 'Montserrat', cursive;
+    border-radius: 15px;
+    box-shadow: 0px 5px 0px #000000;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.BasicTarife {
+    width: 278px;
+    height: 411px;
+    background-color: #1BDBC4;
+    border-radius: 15px;
+    box-shadow: 0px 5px 0px #000000;
+    border: 2px solid black;
+}
+
+.BasicTarife p {
+    padding-left: 30px;
+}
+
+.BasicTarife p:nth-child(1) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.BasicTarife p:nth-child(2) {
+    font-size: 30px;
+    font-weight: 600;
+    color: #1C1C1D;
+    padding-top: 20px;
+    font-family: 'Montserrat', cursive;
+}
+
+.BasicTarife p:nth-child(3) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.BasicTarife p:nth-child(4) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.BasicTarife p:nth-child(5) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.BasicTarife p:nth-child(6) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.AdvencedTarife {
+    width: 278px;
+    height: 411px;
+    background-color: #962EFF;
+    border-radius: 15px;
+    box-shadow: 0px 5px 0px #000000;
+    border: 2px solid black;
+}
+
+.AdvencedTarife p {
+    padding-left: 30px;
+}
+
+.AdvencedTarife p:nth-child(1) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.AdvencedTarife p:nth-child(2) {
+    font-size: 30px;
+    font-weight: 600;
+    color: #1C1C1D;
+    padding-top: 20px;
+    font-family: 'Montserrat', cursive;
+}
+
+.AdvencedTarife p:nth-child(3) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.AdvencedTarife p:nth-child(4) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.AdvencedTarife p:nth-child(5) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.AdvencedTarife p:nth-child(6) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.MostTarife {
+    width: 278px;
+    height: 411px;
+    background-color: #FFBD12;
+    border-radius: 15px;
+    box-shadow: 0px 5px 0px #000000;
+    border: 2px solid black;
+}
+
+.MostTarife p {
+    padding-left: 30px;
+}
+
+.MostTarife p:nth-child(1) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.MostTarife p:nth-child(2) {
+    font-size: 30px;
+    font-weight: 600;
+    color: #1C1C1D;
+    padding-top: 20px;
+    font-family: 'Montserrat', cursive;
+}
+
+.MostTarife p:nth-child(3) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 30px;
+}
+
+.MostTarife p:nth-child(4) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.MostTarife p:nth-child(5) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.MostTarife p:nth-child(6) {
+    font-size: 18px;
+    font-weight: 500;
+    color: #1C1C1D;
+    padding-top: 10px;
+}
+
+.TarifesTogether {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.LastSection {
+    margin-top: 196px;
+}
+
+.AppStoreLast {
+    box-shadow: 0px 5px 0px #1a1a1a;
+    width: 189px;
+    height: 52px;
+    background-color: #FA6648;
+    color: black;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 15px;
+    border: 2px solid black;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.PlayMarketLast {
+    box-shadow: 0px 5px 0px #1a1a1a;
+    width: 189px;
+    height: 52px;
+    background-color: #FA6648;
+    color: black;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 15px;
+    border: 2px solid black;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.BlockTitle p:nth-child(1) {
+    font-size: 45px;
+    font-weight: 600;
+    color: #1C1C1D;
+    font-family: 'Permanent Marker', cursive;
+    margin-top: 90px;
+}
+
+.BlockTitle p:nth-child(2) {
+    font-size: 18px;
+    font-weight: 400;
+    color: #474A57;
+    font-family: 'Montserrat', cursive;
+    padding-top: 25px;
+}
+
+.buttontogethertwo {
+    display: flex;
+    gap: 29px;
+    margin-top: 50px;
+}
+
+.LoginBlock {
+    width: 483px;
+    height: 541px;
+    box-shadow: 0px 5px 0px #000000;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+.login {
+    display: flex;
+    gap: 12px;
+}
+
+.login .tab {
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.login label:nth-child(1) {
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.login label:nth-child(2) {
+    margin-top: 40px;
+}
+
+
+.login p:nth-child(1) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #FA6648;
+    margin-left: 40px;
+    margin-top: 40px;
+}
+
+.login p:nth-child(2) {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1C1C1D;
+    margin-top: 40px;
+}
+
+.Inputs input {
+    width: 403px;
+    height: 52px;
+    color: #000000;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 15px;
+    border: 2px solid black;
+    box-shadow: 0px 2px 0px #000000;
+    margin-left: 40px;
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+#sign:checked~.login label[for="sign"] {
+    color: #ff6a4d;
+}
+
+#sign:checked~.login label[for="login"] {
+    color: black;
+}
+
+#login:checked~.login label[for="login"] {
+    color: #ff6a4d;
+}
+
+#login:checked~.login label[for="sign"] {
+    color: black;
+}
+
+
+#login:checked~.Inputs .name,
+#login:checked~.Inputs .company1,
+#login:checked~.Inputs .company2,
+#login:checked~.ForumTogether {
+    display: none;
+}
+
+
+.loginText {
+    display: none;
+}
+
+#login:checked~.sing .signText {
+    display: none;
+}
+
+#login:checked~.sing .loginText {
+    display: inline;
+}
+
+.Right {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 32px;
+    height: 32px;
+    background-color: #FFBD12;
+    color: #000000;
+    border-radius: 8px;
+    border: 2px solid black;
+    margin-left: 40px;
+    margin-top: 22px;
+    cursor: pointer;
+    position: relative;
+}
+
+.Right:checked::after {
+    content: "✔";
+    position: absolute;
+    left: 6px;
+    top: -2px;
+
+    font-size: 22px;
+    font-weight: bold;
+    color: black;
+}
+
+.ForumTogether {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.ForumTogether label {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.ForumTogether label {
+    font-size: 18px;
+    font-weight: 500;
+    color: #474A57;
+    font-family: 'Montserrat', cursive;
+    align-items: center;
+    margin-top: 18px;
+}
+
+.sing {
+    width: 403px;
+    height: 54px;
+    box-shadow: 0px 5px 0px #000000;
+    border: 2px solid black;
+    color: white;
+    font-family: 'Montserrat', cursive;
+    background-color: #FA6648;
+    margin: auto;
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 16px;
+    font-weight: 900;
+    margin-top: 50px;
+}
+
+.LastTogether {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer {
+    width: 100%;
+    height: 136px;
+    background-color: #7711DD;
+    align-items: center;
+    display: flex;
+    margin-top: 80px;
+}
+
+.footertogether {
+    display: flex;
+    justify-content: space-between;
+}
+
+.AppStoreFooter {
+    box-shadow: 0px 5px 0px #1a1a1a;
+    width: 189px;
+    height: 52px;
+    background-color: #FFBD12;
+    color: black;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 15px;
+    border: 2px solid black;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.PlayMarketFooter {
+    box-shadow: 0px 5px 0px #1a1a1a;
+    width: 189px;
+    height: 52px;
+    background-color: #FFBD12;
+    color: black;
+    font-size: 16px;
+    font-weight: 900;
+    border-radius: 15px;
+    border: 2px solid black;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    gap: 10px;
+    padding-left: 30px;
+}
+
+.FooterBtn {
+    display: flex;
+    gap: 30px;
+}
+
+.FooterTitle {
+    font-size: 17px;
+    font-weight: 700;
+    font-family: 'Montserrat', cursive;
+    color: #FFFFFF;
+    display: flex;
+    gap: 35px;
+}
+
+.white {
+    color: white;
+}
+
+.active {
+    background: #000;
+    color: #fff;
+}
+
+.mobileMenu {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+
+    position: absolute;
+    top: 80px;
+    right: 20px;
+
+    width: 200px;
+    padding: 20px;
+
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.mobileMenu.active {
+    display: flex;
+}
+
+.mobileMenu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
